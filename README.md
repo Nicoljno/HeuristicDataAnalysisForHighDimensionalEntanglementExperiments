@@ -74,7 +74,7 @@ For the default maximally entangled state mixed with uniform noise, the witness 
 
 Run these commands independently in a terminal. Both use two bases and `r = d - 1`.
 
-**Table II.** Compare the Li et al. bound, Eq. (C17) and Observation 1 for CGLMP measurements in dimensions 2 through 12. The script writes 'comparison_li_eigen_cglmp.txt'.
+**Table II.** Compare the Li et al. bound, Eq. (C17) and Observation 1 for CGLMP measurements in dimensions 2 through 12. The script writes `comparison_li_eigen_cglmp.txt`.
 
 ```sh
 julia SN_witness_comparison.jl cglmp
