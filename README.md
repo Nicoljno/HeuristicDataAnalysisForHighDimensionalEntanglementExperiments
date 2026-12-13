@@ -85,3 +85,13 @@ julia SN_witness_comparison.jl cglmp
 ```sh
 julia SN_witness_comparison.jl
 ```
+
+## Genuine multipartite entanglement
+
+The critical visibility of noisy multipartite GHZ states for detecting genuine multipartite entanglement dimensionality can be computed by running
+
+```sh
+GME.jl 
+```
+
+It compares the analytical threshold of a minimal two-setting fidelity witness with the numerical estimate obtained by optimizing over the full measurement behavior using Snoopi.
