@@ -1,6 +1,6 @@
-# Heuristic data analysis for high-dimensional entanglement experiments
+# Practical Estimation Snoopi
 
-Julia scripts for the examples in the paper "Heuristic data analysis for high-dimensional entanglement experiments". The conditional gradient calculations use [Snoopi.jl](https://github.com/Nicoljno/Snoopi.jl), which also provides the multipartite examples.
+Julia scripts for the examples in the paper "Practical estimation of high-dimensionality in entanglement experiments". The conditional gradient calculations use [Snoopi.jl](https://github.com/Nicoljno/Snoopi.jl), which also provides the multipartite examples.
 
 ## Setup
 
