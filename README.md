@@ -1,6 +1,6 @@
-# Practical Estimation Snoopi
+# Practical Estimation SNOOPi
 
-Julia scripts for the examples in the paper "Practical estimation of high-dimensionality in entanglement experiments". The conditional gradient calculations use [Snoopi.jl](https://github.com/Nicoljno/Snoopi.jl), which also provides the multipartite examples.
+Julia scripts for the examples in the paper "Practical estimation of high-dimensionality in entanglement experiments". The conditional gradient calculations use [SNOOPi.jl](https://github.com/Nicoljno/SNOOPi.jl), which also provides the multipartite examples.
 
 ## Setup
 
@@ -8,7 +8,7 @@ Start Julia in the directory containing the scripts. Install the dependencies on
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/Nicoljno/Snoopi.jl", rev="main")
+Pkg.add(url="https://github.com/Nicoljno/SNOOPi.jl", rev="main")
 Pkg.add(["Ket", "MosekTools", "Plots", "LaTeXStrings", "DelimitedFiles"])
 ```
 
@@ -94,4 +94,4 @@ The critical visibility of noisy multipartite GHZ states for detecting genuine m
 GME.jl 
 ```
 
-It compares the analytical threshold of a minimal two-setting fidelity witness with the numerical estimate obtained by optimizing over the full measurement behavior using Snoopi.
+It compares the analytical threshold of a minimal two-setting fidelity witness with the numerical estimate obtained by optimizing over the full measurement behavior using SNOOPi.
