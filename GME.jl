@@ -1,7 +1,7 @@
 using FrankWolfe
 using Ket
 using LinearAlgebra
-using Snoopi
+using SNOOPi
 
 function pauli_xyz_measurements(::Type{T}) where {T<:Real}
     d = 2
@@ -192,8 +192,8 @@ v_crit_eq6 = (W_bound - W_noise) / (W_ghz - W_noise)
 println("Minimal GHZ witness value = $W_ghz")
 println("Corresponding critical visibility = $v_crit_eq6")
 
-lmo = Snoopi.MultipartiteLMO(dims, Ms, k)
-f, grad! = Snoopi.fw_quadratic_f_and_grad(pp)
+lmo = SNOOPi.MultipartiteLMO(dims, Ms, k)
+f, grad! = SNOOPi.fw_quadratic_f_and_grad(pp)
 X0 = FrankWolfe.compute_extreme_point(lmo, -pp)
 
 
