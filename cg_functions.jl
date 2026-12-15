@@ -1,4 +1,4 @@
-using Snoopi
+using SNOOPi
 using Ket
 using LinearAlgebra
 using MosekTools
@@ -114,7 +114,7 @@ function run_high_dim_entanglement_mub(
             p, A, B = mub_ensemble_prob(1.0, d, m; state=state_factory(d))
             p_noise = fill(1.0 / d^2, size(p))
             for r in ranks(d)
-                lmo = Snoopi.SchmidtNumberLMO(A, B, r)
+                lmo = SNOOPi.SchmidtNumberLMO(A, B, r)
                 oracle_options = merge((rng=MersenneTwister(seed + d * d + r),), lmo_options)
                 v, _, result = visibility_threshold(lmo, p, p_noise;
                     max_iteration, lmo_options=oracle_options, kwargs...)
@@ -156,7 +156,7 @@ function run_high_dim_entanglement_cglmp(
             p = probability_distribution(state_factory(d), A, B)
             p_noise = fill(1.0 / d^2, size(p))
             for r in ranks(d)
-                lmo = Snoopi.SchmidtNumberLMO(A, B, r)
+                lmo = SNOOPi.SchmidtNumberLMO(A, B, r)
                 oracle_options = merge((rng=MersenneTwister(seed + d * d + r),), lmo_options)
                 v, _, result = visibility_threshold(lmo, p, p_noise;
                     max_iteration, lmo_options=oracle_options, kwargs...)
@@ -197,7 +197,7 @@ function run_high_dim_steering_mub(
             p, _, B = mub_ensemble_prob(1.0, d, m; state=state_factory(d))
             p_noise = fill(1.0 / d^2, size(p))
             for r in ranks(d)
-                lmo = Snoopi.SteeringLMO(B, d, m, r; optimizer)
+                lmo = SNOOPi.SteeringLMO(B, d, m, r; optimizer)
                 oracle_options = merge((rng=MersenneTwister(seed + d * d + r),), lmo_options)
                 v, _, result = visibility_threshold(lmo, p, p_noise;
                     max_iteration, lmo_options=oracle_options, kwargs...)
@@ -239,7 +239,7 @@ function run_high_dim_bell_cglmp(
             p = probability_distribution(state_factory(d), A, B)
             p_noise = fill(1.0 / d^2, size(p))
             for r in ranks(d)
-                lmo = Snoopi.BellLMO{Float64}(2, 2, d, d, r; optimizer)
+                lmo = SNOOPi.BellLMO{Float64}(2, 2, d, d, r; optimizer)
                 oracle_options = merge((rng=MersenneTwister(seed + d * d + r),), lmo_options)
                 v, _, result = visibility_threshold(lmo, p, p_noise;
                     max_iteration, lmo_options=oracle_options, kwargs...)
@@ -282,7 +282,7 @@ function run_high_dim_bell_bkp(
             p = probability_distribution(state_factory(d), A, B)
             p_noise = fill(1.0 / d^2, size(p))
             for r in ranks(d)
-                lmo = Snoopi.BellLMO{Float64}(m, m, d, d, r; optimizer)
+                lmo = SNOOPi.BellLMO{Float64}(m, m, d, d, r; optimizer)
                 oracle_options = merge((rng=MersenneTwister(seed + d * d + r),), lmo_options)
                 v, _, result = visibility_threshold(lmo, p, p_noise;
                     max_iteration, lmo_options=oracle_options, kwargs...)
